@@ -1,0 +1,6 @@
+{
+  "name": "TPQ Tahfidz Al Bayan",
+  "description": "Integrated Islamic Learning, Student Information, and 5 Juz Madinah Tahfidz Certification Management System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
